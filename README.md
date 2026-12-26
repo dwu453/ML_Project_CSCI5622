@@ -59,6 +59,11 @@ I compared the baseline with two models: a logistic regression model with an ela
 | Logistic regression | 0.887 | 0.839 | 0.804–0.965 | 146 (held-out test set) |
 | **Gradient boosting tree** | **0.962** | **0.839** | 0.904–1.00 | 146 (held-out test set) |
 
+### Top Features
+![Top 15 logistic regression features](results/top_features.png)
+
+Red bars push the prediction toward surgery, and blue bars push it toward treatment without surgery. The black lines are 95% confidence intervals.
+
 ## Credits
 Marcinkevičs, R., Reis Wolfertstetter, P., Klimiene, U., Ozkan, E., Chin-Cheong, K., Paschke, A., Zerres, J., Denzinger, M., Niederberger, D., Wellmann, S., Knorr, C., & Vogt, J. E. (2023). *Regensburg Pediatric Appendicitis Dataset* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7669442
 
