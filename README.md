@@ -1,7 +1,7 @@
 # Pediatric Appendicitis Triage Prediction
 The goal of this project was to determine which children suspected of appendicitis should be seen by a pediatric surgeon with limited operating room time. Each patient in the dataset was managed in one of three ways: primary surgical, secondary surgical, or conservative (treated without surgery). I combined the two surgical categories, so the models predict either surgical or conservative.
 
-**Main result:** Gradient boosting reached 0.96 recall on held-out patients, compared with 0.67 for the Alvarado score.
+**Main result:** Gradient boosting reached 0.96 recall on held-out patients, compared with 0.68 for the Alvarado score on the same patients.
 
 Derwin Wu
 
@@ -57,7 +57,7 @@ I compared the baseline with two models: a logistic regression model with an ela
 
 | Model | Recall | Specificity | Recall 95% CI | Patients |
 |---|---|---|---|---|
-| Alvarado score (baseline) | 0.667 | 0.721 | – | 729 (all with a score) |
+| Alvarado score (baseline) | 0.679 | 0.624 | – | 146 (held-out test set) |
 | Logistic regression | 0.887 | 0.839 | 0.804–0.965 | 146 (held-out test set) |
 | **Gradient boosting tree** | **0.962** | **0.839** | 0.904–1.00 | 146 (held-out test set) |
 
