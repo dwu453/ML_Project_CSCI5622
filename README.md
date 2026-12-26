@@ -13,7 +13,7 @@ Derwin Wu
 Requires Python3 with `numpy`, `matplotlib`, `pandas`, `sklearn`.
 
 ```bash
-pip install numpy matplotlib pandas sklearn
+pip install -r requirements.txt
 ```
 
 ## Usage
