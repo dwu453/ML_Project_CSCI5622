@@ -1,5 +1,7 @@
 # Pediatric Appendicitis Triage Prediction
-The goal of this project was to determine which children suspected of appendicitis should be seen by a pediatric surgeon with limited operating room time.
+The goal of this project was to determine which children suspected of appendicitis should be seen by a pediatric surgeon with limited operating room time. Each patient in the dataset was managed in one of three ways: primary surgical, secondary surgical, or conservative (treated without surgery). I combined the two surgical categories, so the models predict either surgical or conservative.
+
+**Main result:** Gradient boosting reached 0.96 recall on held-out patients, compared with 0.67 for the Alvarado score.
 
 Derwin Wu
 
@@ -22,14 +24,14 @@ Run the cells in machine_learning_final_project.ipynb
 ### `machine_learning_final_project.ipynb` 
 - Gradient boosting and logistic regression models
 ### `appendicitis_data.xlsx`
-- Raw appendictitis data
+- Raw appendicitis data
 ### `data_processing.py`
 - Code for imputing missing values in `appendicitis_data.xlsx`
 ### `explore.py`
 - Code for exploring features
 
 ## Results
-For the baseline, I used the Alvarado score to predict the management category (primary surgical, secondary surgical, conservative). The Alvarado score is a score that's used to determine the likelihood of acute appendicitis
+For the baseline, I used the Alvarado score, which estimates the likelihood of acute appendicitis. Patients scoring 7 or higher were predicted to need surgery.
 
 ### Models and Hyperparameters
 I compared the baseline with two models: a logistic regression model with an elastic net penalty, and a gradient boosting tree. Both were tuned with stratified 5-fold cross-validation, choosing the hyperparameters with the highest average recall while keeping specificity at 0.8 or higher.
@@ -60,7 +62,9 @@ I compared the baseline with two models: a logistic regression model with an ela
 | **Gradient boosting tree** | **0.962** | **0.839** | 0.904–1.00 | 146 (held-out test set) |
 
 ### Top Features
-![Top 15 logistic regression features](results/top_features.png)
+<p align="center">
+  <img src="results/top_features.png" alt="Top 15 logistic regression features" width="750">
+</p>
 
 Red bars push the prediction toward surgery, and blue bars push it toward treatment without surgery. The black lines are 95% confidence intervals.
 
@@ -68,5 +72,5 @@ Red bars push the prediction toward surgery, and blue bars push it toward treatm
 Marcinkevičs, R., Reis Wolfertstetter, P., Klimiene, U., Ozkan, E., Chin-Cheong, K., Paschke, A., Zerres, J., Denzinger, M., Niederberger, D., Wellmann, S., Knorr, C., & Vogt, J. E. (2023). *Regensburg Pediatric Appendicitis Dataset* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7669442
 
 ## Contact
-Feel free to reach out to the authors with any questions:
+Feel free to reach out to me with any questions:
 - Derwin Wu: dewu3316@colorado.edu
